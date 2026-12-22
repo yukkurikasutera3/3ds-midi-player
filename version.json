@@ -1,7 +1,7 @@
 {
-  "version": "2.3.3",
-  "version_code": 20303,
-  "cia_url": "https://github.com/yukkurikasutera3/3ds-midi-player/releases/download/v2.3.3/midiplayer.cia",
-  "cia_size": 3247040,
-  "cia_sha256": "76765fff97a2e39ac8d922b03ec50f79175c10902a8ebaab8736e619f1afa311"
+  "version": "2.4.0",
+  "version_code": 20400,
+  "cia_url": "https://github.com/yukkurikasutera3/3ds-midi-player/releases/download/v2.4.0/midiplayer.cia",
+  "cia_size": 3250624,
+  "cia_sha256": "e69d8292d716e58d1edeade041d2561f7d5aac1c59900a2dd5b19462d867e10f"
 }
