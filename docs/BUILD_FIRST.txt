@@ -1,0 +1,5 @@
+CIAツールPATH修正版です。
+C:\devkitPro\msys2\usr\local\binのmakerom.exeとbannertool.exeをBATが自動認識します。
+
+CIAビルド:
+  build_cia.bat clean

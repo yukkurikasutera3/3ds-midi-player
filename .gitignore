@@ -1,0 +1,8 @@
+build/
+*.cia
+*.3dsx
+*.elf
+*.smdh
+*.o
+*.d
+release_upload/

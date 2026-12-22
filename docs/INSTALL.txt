@@ -1,0 +1,5 @@
+1. Copy these files over the application folder.
+2. Run publish_update.bat and publish a NEW version such as 1.0.1.
+   It automatically creates the update-channel branch and uploads version.json + midiplayer.cia.
+3. Build/install the included v1.0.0 bootstrap CIA once with build_cia.bat.
+4. On 3DS, open INFO and press A.
